@@ -1,0 +1,52 @@
+
+__pycache__/
+debug/
+*.egg-info/
+*.html
+*.ipynb
+*.*.pptx
+*.blend
+*.blend1
+*.npz
+
+# Ignore build artifacts
+build/
+dist/
+
+# Ignore dependencies
+node_modules/
+vendor/
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore IDE and editor files
+.idea/
+.vscode/
+
+# Ignore compiled binaries
+*.exe
+*.dll
+*.so
+
+# Ignore package lock files
+package-lock.json
+yarn.lock
+
+# Ignore environment-specific files
+.env
+.env.local
+.env.*.local
+
+# Ignore sensitive or private information
+secrets.txt
+credentials.json
+
+# Ignore backup files
+*.bak
+*.swp
+*.~
+
+# Ignore macOS specific files
+.DS_Store
