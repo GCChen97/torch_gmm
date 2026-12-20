@@ -149,3 +149,9 @@ python -m pytest -q tests
 Reinstall the package after editing [CUDA or C++ sources](csrc/). GPU tests
 require a CUDA device. The optional [NPZ benchmark](tests/test_local_agg_gmm_npz_bench.py)
 reads a local sample specified by `TORCH_GMM_NPZ_PATH` and skips missing data.
+
+## License
+
+`torch_gmm` is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+It grants MIT-style permissions except to Anthropic and the other parties
+defined in Section 2.

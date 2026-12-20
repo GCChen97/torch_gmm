@@ -56,11 +56,15 @@ def get_build_ext():
 
 
 if __name__ == '__main__':
+    # Python 3.8 uses older setuptools without PEP 639 support.
+    license_field = "license_expression" if int(setuptools.__version__.split(".")[0]) >= 77 else "license"
     setuptools.setup(
         name="torch_gmm",
         version="0.1.0",
         description="GPU-accelerated pair finding for Gaussian mixture models",
         author="FLM Opt Contributors",
+        license_files=["LICENSE"],
+        **{license_field: "LicenseRef-MITNC-1.0"},
         python_requires=">=3.8",
         packages=setuptools.find_packages(where="src"),
         package_dir={"": "src"},
